@@ -1,0 +1,9 @@
+name: Suggest an idea
+description: Something you'd like Isoya to do
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what would it help you do?
+    validations:
+      required: true
