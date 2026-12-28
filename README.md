@@ -30,7 +30,7 @@ Isoya puts Ivy, your personal assistant, on your PC.
 
 ## Install
 
-1. Select **Download from the Microsoft Store** above, or download the **direct installer**: a small file from Microsoft that installs Isoya for you.
+1. Select **Download from the Microsoft Store** above, or download the **direct installer**: a small file from Microsoft that installs Isoya for you. If you use winget: `winget install 9N0QP7TF1GZK --source msstore`.
 2. Open Isoya and choose how Ivy thinks: paste an API key (OpenAI, Anthropic, Google, OpenRouter and others), or download a model that runs on your PC.
 
 Updates arrive by themselves through the Microsoft Store.
