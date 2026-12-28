@@ -7,7 +7,7 @@
 **A free personal AI assistant for your Windows PC.**<br>
 Use your own AI key, or run a model on your own computer.
 
-<a href="https://apps.microsoft.com/detail/9N0QP7TF1GZK?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Download from the Microsoft Store"></a>
+<a href="https://apps.microsoft.com/detail/9n0qp7tf1gzk?cid=github&hl=en-US&gl=US"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Download from the Microsoft Store"></a>
 
 [Direct installer](https://get.microsoft.com/installer/download/9N0QP7TF1GZK?cid=github) · [Website](https://calvemor.com/ventures/isoya) · [Privacy](https://calvemor.com/isoya/privacy) · [Report a problem](../../issues/new/choose)
 
