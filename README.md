@@ -7,7 +7,7 @@
 **A free personal AI assistant for your Windows PC.**<br>
 Use your own AI key, or run a model on your own computer.
 
-<a href="https://apps.microsoft.com/detail/9N0QP7TF1GZK?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"></a>
+<a href="https://apps.microsoft.com/detail/9N0QP7TF1GZK?cid=github"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Download from the Microsoft Store"></a>
 
 [Direct installer](https://get.microsoft.com/installer/download/9N0QP7TF1GZK?cid=github) · [Website](https://calvemor.com/ventures/isoya) · [Privacy](https://calvemor.com/isoya/privacy) · [Report a problem](../../issues/new/choose)
 
@@ -30,7 +30,7 @@ Isoya puts Ivy, your personal assistant, on your PC.
 
 ## Install
 
-1. Select **Get it from Microsoft** above, or download the **direct installer**: a small file from Microsoft that installs Isoya for you.
+1. Select **Download from the Microsoft Store** above, or download the **direct installer**: a small file from Microsoft that installs Isoya for you.
 2. Open Isoya and choose how Ivy thinks: paste an API key (OpenAI, Anthropic, Google, OpenRouter and others), or download a model that runs on your PC.
 
 Updates arrive by themselves through the Microsoft Store.
